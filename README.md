@@ -4,7 +4,7 @@ Most "best bitcoin mixer" lists are affiliate pages with a fee table attached. I
 
 ## Why five minutes is enough
 
-A mixer asks you to send coins first and trust it afterwards. That order is the risk. Everything that matters can be inspected before the first satoshi moves: the price, the limits, whether an account exists, whether a receipt can be verified, and whether a status page exists at all. The rest is copy.
+A mixer asks you to send coins first and trust it afterwards. That order is the risk. Checks 1 through 4 — price and limits, the receipt, the key binding, the status page — all run before the first satoshi moves; creating a request costs nothing. Check 5, the payout, is the one thing you can confirm only after it happens, and it is why the first four matter. The rest is copy.
 
 Imposter websites are one of the most common reported crypto scams, according to the California DFPI's public scam tracker (read December 2026). A clone can copy a logo and a layout. It cannot copy a signing key bound to another domain. That is what the checks below are for.
 
@@ -13,12 +13,12 @@ Imposter websites are one of the most common reported crypto scams, according to
 | # | Check | How to run it | What passing looks like |
 |---|---|---|---|
 | 1 | Fee and limits | Open the calculator and enter a typical amount | The fee and the minimum/maximum are printed and respond to the amount. No "contact us for pricing" |
-| 2 | Receipt | Create a request, then open the machine-readable proof | One file with the order facts, a signature, the signing address and the exact signed string |
+| 2 | Receipt | Create a request (moves no coins), then open the machine-readable proof | One file with the order facts, a signature, the signing address and the exact signed string |
 | 3 | Key binding | `dig +short TXT _proof.<domain>` | A record carrying the signing address and a signature; the domain itself is DNSSEC-signed |
 | 4 | Status page | Open the request link before depositing | The current stage is visible without an account or an app |
 | 5 | Payout | Paste the payout transaction into any block explorer | The transaction exists and pays your address; it shares no input with your deposit |
 
-On this service the calculator shows a 0% service fee and a range of 0.0001 to 1,000,000 BTC, the deposit window is 30 minutes, and a signed proof exists from the moment the request is created (values read on 7 December 2026). The status link needs no account, and the payout is an ordinary on-chain transaction.
+On this service the calculator shows a 0% service fee and a range of 0.0001 to 1,000,000 BTC, the deposit window is 30 minutes, and a signed proof exists from the moment the request is created (values read on 8 December 2026). The status link needs no account, and the payout is an ordinary on-chain transaction.
 
 ## What the receipt actually is
 
@@ -66,6 +66,6 @@ If a service fails checks 2 and 3, its privacy paragraph has no public anchor. "
 - [Ten checks before you send coins](bitcoin-mixer-checklist.md) applies the same sequence to a service that is not on this page.
 - [CoinJoin or a no-pool mixer](no-pool-vs-coinjoin.md) explains what each model changes for the user, and what it does not.
 
-Check the fee, the receipt, the key, the status page and the payout. Five minutes, no account, no trust required. Then send coins, or do not.
+Check the fee, the receipt, the key, the status page and the payout. Five minutes, no account, nothing taken on faith. Then send coins, or do not.
 
 Brutally clean is a slogan. Brutally verifiable is a test.

@@ -10,7 +10,7 @@ The status is what follows. It is narrower than "legal everywhere", and stronger
 
 In 2019 FinCEN clarified that mixers and tumblers of convertible virtual currency are money transmitters under the Bank Secrecy Act. That means registration, an anti-money-laundering program, and recordkeeping. Not a ban. A duty on the business.
 
-The first large bill arrived in October 2020: a [$60 million civil penalty](https://www.fincen.gov/news/news-releases/first-bitcoin-mixer-penalized-fincen-violating-anti-money-laundering-laws) against the operator of Helix, who ran it as an unregistered money services business from 2014 to 2017. Helix was associated with wallet addresses that sent or received more than $311 million, across over 1,225,000 transactions. The same operator was prosecuted for conspiracy to launder money and for running an unlicensed money transmitting business. Read the charge again: the business was unlicensed, not the mixing.
+The first large bill arrived in October 2020: a [$60 million civil penalty](https://www.fincen.gov/news/news-releases/first-bitcoin-mixer-penalized-fincen-violating-anti-money-laundering-laws) against the operator of Helix, who ran it as an unregistered money services business from 2014 to 2017. Helix was associated with wallet addresses that sent or received more than $311 million, across over 1,225,000 transactions. The same operator was prosecuted for conspiracy to launder money and for running an unlicensed money transmitting business. Read the charge again: unlicensed transmission, not the act of mixing.
 
 ChipMixer followed in March 2023. DOJ [charged its operator](https://www.justice.gov/archives/opa/pr/justice-department-investigation-leads-takedown-darknet-cryptocurrency-mixer-processed-over-3) with money laundering, operating an unlicensed money transmitting business, and identity theft. The service had processed more than $3 billion; Germany seized its back-end servers and more than $46 million in cryptocurrency. The complaint's point was not that customers used a mixer. It was that the operator skipped FinCEN registration and collected no identifying information.
 
@@ -24,8 +24,8 @@ Operate. Knowledge. Those are the two words that carry the charge.
 |---|---|---|---|
 | Helix | 2020 | operator | unregistered money transmission; laundering conspiracy |
 | ChipMixer | 2023 | operator | unlicensed money transmission; money laundering; identity theft |
-| Samourai | 2024 | co-founders | money laundering |
-| Blender / Sinbad | 2025 | operators | money laundering |
+| [Samourai](https://www.justice.gov/usao-sdny/pr/founders-and-ceo-cryptocurrency-mixing-service-arrested-and-charged-money-laundering) | 2024 | co-founders | money laundering |
+| [Blender / Sinbad](https://www.justice.gov/usao-ndga/pr/operators-cryptocurrency-mixers-charged-money-laundering) | 2025 | operators | money laundering |
 
 ## Sanctions are a different instrument
 

@@ -24,7 +24,16 @@ On this service the live calculator shows a 0% service fee. In practice:
 
 That last point is the one most "0% fee" headlines leave out. The service takes nothing; the network still charges for block space.
 
-![The live calculator on the homepage, showing the amount input, the 0% service fee and the BTC limits](assets/calculator.png)
+## What the total cost line means
+
+The calculator prints two numbers and they measure different things. Keep them apart.
+
+- The **service fee** is the 0%. That is the share the mixer keeps on top of the transfer: nothing.
+- The **total cost** line — about 1.48% on a 0.01 BTC transfer when the panel below was captured on 7 December 2026 — is what it costs to execute the transfer itself: the network fees and conversion costs required to move the coins through the route and deliver BTC to the payout address. It is not a commission.
+
+On 0.01 BTC the calculator showed 0.0098525 BTC received. The difference between the two is that execution cost, printed before you commit. The line moves with the rate, so your number will differ; the point is that it is shown separately instead of hiding inside a percentage badge.
+
+![The live calculator panel with 0.01 BTC entered: the receive amount, the total cost line and the BTC limits, captured 7 December 2026](assets/calculator.png)
 
 ## The published band, December 2026
 
@@ -35,10 +44,10 @@ These are service fees as published on the providers' own pages, read on 7 Decem
 | bittumbler.io/fees | 0.1% | Calls it the lowest verified rate; says network fee is included in the service fee |
 | chipmixer.co | 1% flat | 0.001–25 BTC, "no hidden charges" advertised |
 | inmix.io | 1.2–1.5% in the quoted example; page states a 1–3% range | Minimum 0.001 BTC |
-| coinjoin.app | 0.1% | CoinJoin model, no-KYC positioning |
+| coinjoin.app | — | Under construction; 404 on re-check 8 December 2026 |
 | Whir (via a December 2026 list) | 1% | Listed as "with additional network fees" |
 
-The published service fees on the pages read for this article ranged from 0.1% to 5% in December 2026, with the upper end coming from the fee ranges those pages describe for the wider market. None of the pages read for this article offered a 0% service fee. In this category, 0% is an outlier, not a table stake.
+The published service fees on the pages read for this article ranged from 0.1% to 3% in December 2026. One page also framed its rivals at 1.5–5%; that is sales copy, not an observed quote. None of the pages read for this article offered a 0% service fee. In this category, 0% is an outlier, not a table stake.
 
 That does not make it the best deal by itself. A cheap percentage with a poor rate or an unusually large minimum can cost more than a higher percentage on a clean quote. Which brings us to the comparison problem.
 

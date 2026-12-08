@@ -72,7 +72,7 @@ Ten checks, each with a pass condition. Apply them to any service, listed or not
 - **5–7:** a partial service. Every missing check is a promise you are accepting on faith.
 - **0–4:** marketing. You are not buying privacy; you are betting on a brand.
 
-Two checks carry most of the weight: the receipt and the key binding. A service can buy reviews and copy a design. It cannot fake a valid signature over its own domain. If you only have time for two, make them numbers 5 and 6.
+Two checks carry most of the weight: the receipt and the key binding. A service can buy reviews and copy a design. A clone cannot copy a signing key bound to another domain. If you only have time for two, make them numbers 5 and 6.
 
 ## What the lists measure
 

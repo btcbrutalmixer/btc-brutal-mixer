@@ -1,6 +1,6 @@
 # How to verify a bitcoin mixer receipt
 
-A "signed receipt" is easy to print and hard to argue with, which is exactly why the phrase is everywhere. The only part that matters is whether you can check the signature yourself. The [BTC Brutal Mixer](https://btcbrutalmixer.com/) receipt uses ordinary Bitcoin message signing: one address, one base64 signature, one exact string, one command. Below is the entire path, including the DNS record that connects the key to the domain. If the signature verifies, the receipt is evidence. If it does not, the receipt is decoration.
+A "signed receipt" is easy to print and hard to argue with, which is exactly why the phrase is everywhere. The only part that matters is whether you can check the signature yourself. The [BTC Brutal Mixer](https://btcbrutalmixer.com/) receipt uses ordinary Bitcoin message signing: one address, one base64 signature, one exact string, one verification. Below is the entire path, including the DNS record that connects the key to the domain. If the signature verifies, the receipt is evidence. If it does not, the receipt is decoration.
 
 ## What is inside the machine-readable proof
 
@@ -27,7 +27,11 @@ On Windows, run the same line in WSL, or use any tool that hashes the UTF-8 byte
 
 ## Step 2 — check the signature
 
-The reference call is Bitcoin Core's `verifymessage`, documented in the [Bitcoin developer reference](https://developer.bitcoin.org/reference/rpc/verifymessage.html). It takes an address, a base64 signature and a single message, and returns true or false. With both values pulled straight from the JSON:
+The signature is the standard Bitcoin `signmessage` format: an address, a base64 signature and the exact message. One limitation matters before you pick a tool. Bitcoin Core's [`verifymessage`](https://developer.bitcoin.org/reference/rpc/verifymessage.html) verifies message signatures for legacy `1...` addresses only; for a segwit `bc1...` address it stops with the error `Address does not refer to key`, not `true` or `false`. The receipt here is signed by a P2WPKH (`bc1...`) address, so the Core call cannot check it — use a verifier that supports bech32.
+
+Paste the address, the signature and the canonical string into a bech32-aware verifier. [verifybitcoinmessage.com](https://verifybitcoinmessage.com/) is one such tool and confirms compatibility with bech32 addresses. The result must be `true`. The verifier is neutral software, not an auditor, and it does not endorse the service; it only answers whether the signature is valid.
+
+If you have Bitcoin Core and the receipt ever carries a legacy address, the same check fits one command:
 
 ```sh
 bitcoin-cli verifymessage "$(jq -j '.proof.address' proof.json)" \
@@ -35,9 +39,7 @@ bitcoin-cli verifymessage "$(jq -j '.proof.address' proof.json)" \
   "$(jq -j '.proof.canonical' proof.json)"
 ```
 
-The result must be `true`. Use the address printed on the receipt: if the address in the JSON differs from the one on the page, stop and treat the proof as unverified.
-
-No Bitcoin Core install? A browser verifier that supports segwit `bc1` addresses works the same way: paste the address, the signature and the canonical string. [verifybitcoinmessage.com](https://verifybitcoinmessage.com/) is one such tool and confirms compatibility with bech32 addresses. The verifier is neutral software, not an auditor, and it does not endorse the service; it only answers whether the signature is valid.
+Either way, use the address printed on the receipt: if the address in the JSON differs from the one on the page, stop and treat the proof as unverified.
 
 ## Step 3 — compare the facts with your order
 
@@ -51,7 +53,7 @@ A signature proves a key signed. It does not prove the key belongs to the site y
 dig +short TXT _proof.btcbrutalmixer.com
 ```
 
-The record carries the version, the domain, the signing address and a signature over everything before the `sig=` field. Drop `sig=` and the signature itself; the remaining string is the exact message `verifymessage` must accept with the same address. A record that verifies ties the key to `btcbrutalmixer.com`, not to a lookalike page.
+The record carries the version, the domain, the signing address and a signature over everything before the `sig=` field. Drop the trailing `sig=` field; the remaining string is the exact message the signature must verify against, with the same address. A record that verifies ties the key to `btcbrutalmixer.com`, not to a lookalike page.
 
 Two follow-ups make the binding stronger:
 
@@ -77,6 +79,6 @@ In the mixer pages read for this article in December 2026, at least one service 
 
 ## Verify one before your next deposit
 
-If you already have a request, its status page carries the proof. If not, the four steps and the signing address are published on the [signed order proofs page](https://btcbrutalmixer.com/proof), and the key and operating principles are on the [about page](https://btcbrutalmixer.com/about). Run the four commands once. A service that cannot survive that test is asking for your trust instead of earning it.
+If you already have a request, its status page carries the proof. If not, the four steps and the signing address are published on the [signed order proofs page](https://btcbrutalmixer.com/proof), and the key and operating principles are on the [about page](https://btcbrutalmixer.com/about). Run the four steps once. A service that cannot survive that test is asking for your trust instead of earning it.
 
 A signature is binary. That is its value.

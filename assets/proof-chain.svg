@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="t d">
+<title id="t">Signed order proof chain</title>
+<desc id="d">Order facts are written as one canonical JSON string, hashed with SHA-256, signed with the service Bitcoin key, and the signing address is bound to the domain by a signed DNS record protected by DNSSEC.</desc>
+<rect width="1200" height="430" rx="16" fill="#0d1117"/>
+<text x="48" y="54" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="26" font-weight="600">Signed order proof: facts &#8594; signature &#8594; DNS</text>
+<text x="48" y="84" fill="#8b949e" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="16">Every arrow is a check you can repeat yourself.</text>
+
+<g font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif">
+<rect x="48" y="120" width="234" height="120" rx="12" fill="#161b22" stroke="#30363d"/>
+<text x="68" y="148" fill="#f7931a" font-size="14" font-weight="600" letter-spacing="1">1 &#183; ORDER FACTS</text>
+<text x="68" y="178" fill="#c9d1d9" font-size="16">request id, amount, fee,</text>
+<text x="68" y="200" fill="#c9d1d9" font-size="16">deposit and payout address,</text>
+<text x="68" y="222" fill="#c9d1d9" font-size="16">status at signing, expiry</text>
+
+<rect x="322" y="120" width="234" height="120" rx="12" fill="#161b22" stroke="#30363d"/>
+<text x="342" y="148" fill="#f7931a" font-size="14" font-weight="600" letter-spacing="1">2 &#183; CANONICAL + SHA-256</text>
+<text x="342" y="178" fill="#c9d1d9" font-size="16">one exact JSON string;</text>
+<text x="342" y="200" fill="#c9d1d9" font-size="16">canonicalHash is its</text>
+<text x="342" y="222" fill="#c9d1d9" font-size="16">SHA-256 fingerprint</text>
+
+<rect x="596" y="120" width="234" height="120" rx="12" fill="#161b22" stroke="#30363d"/>
+<text x="616" y="148" fill="#f7931a" font-size="14" font-weight="600" letter-spacing="1">3 &#183; SIGNATURE</text>
+<text x="616" y="178" fill="#c9d1d9" font-size="16">bitcoin-message format,</text>
+<text x="616" y="200" fill="#c9d1d9" font-size="16">base64, over the exact</text>
+<text x="616" y="222" fill="#c9d1d9" font-size="16">canonical string</text>
+
+<rect x="870" y="120" width="234" height="120" rx="12" fill="#161b22" stroke="#30363d"/>
+<text x="890" y="148" fill="#f7931a" font-size="14" font-weight="600" letter-spacing="1">4 &#183; PRINTED ADDRESS</text>
+<text x="890" y="180" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15">bc1qf08tt2t9a</text>
+<text x="890" y="201" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15">flx25eyp2eulfg</text>
+<text x="890" y="222" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15">6f4fpeccn0d9jc8</text>
+
+<g stroke="#f7931a" stroke-width="2" fill="none">
+<path d="M282 180 H312"/><path d="M556 180 H586"/><path d="M830 180 H860"/>
+</g>
+<g fill="#f7931a">
+<path d="M312 180 l-10 -5 v10 z"/><path d="M586 180 l-10 -5 v10 z"/><path d="M860 180 l-10 -5 v10 z"/>
+</g>
+
+<path d="M987 240 V296" stroke="#3fb950" stroke-width="2" stroke-dasharray="5 5"/>
+</g>
+
+<g font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif">
+<rect x="48" y="300" width="1104" height="100" rx="12" fill="#161b22" stroke="#30363d"/>
+<text x="68" y="328" fill="#3fb950" font-size="14" font-weight="600" letter-spacing="1">DNS TRUST ANCHOR &#183; CHECK WITH DIG</text>
+<text x="68" y="354" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16">_proof.btcbrutalmixer.com TXT: v=bm1; domain=&#8230;; key=&#8230;; sig=&#8230;</text>
+<text x="68" y="380" fill="#8b949e" font-size="16">DNSSEC validates the answer (ad flag), and the signed _canary record carries an explicit expires= date.</text>
+</g>
+</svg>

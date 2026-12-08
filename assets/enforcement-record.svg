@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" role="img" aria-labelledby="title desc">
+  <title id="title">U.S. record on bitcoin mixers, 2019–2026</title>
+  <desc id="desc">Timeline: FinCEN guidance 2019, Helix penalty 2020, Tornado Cash sanctions 2022, ChipMixer charges 2023, Fifth Circuit ruling 2024, delisting and Secret Service advisory 2025, Treasury report and FinCEN withdrawal 2026. The record separates three positions: operator, service, customer.</desc>
+  <rect x="0" y="0" width="1000" height="620" rx="16" fill="#0d1117" stroke="#30363d"/>
+  <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="36" y="54" fill="#e6edf3" font-size="26" font-weight="600">U.S. record on bitcoin mixers, 2019–2026</text>
+    <text x="36" y="84" fill="#8b949e" font-size="15">Who was regulated, who was charged, what a court changed</text>
+
+    <line x1="170" y1="126" x2="170" y2="548" stroke="#30363d" stroke-width="2"/>
+
+    <!-- 2019 -->
+    <circle cx="170" cy="150" r="6" fill="#0d1117" stroke="#d29922" stroke-width="2.5"/>
+    <text x="146" y="155" fill="#8b949e" font-size="14" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">2019</text>
+    <text x="194" y="150" fill="#e6edf3" font-size="16" font-weight="600">FinCEN: mixers are money transmitters</text>
+    <text x="194" y="172" fill="#8b949e" font-size="14">registration, AML program, recordkeeping</text>
+
+    <!-- 2020 -->
+    <circle cx="170" cy="204" r="6" fill="#0d1117" stroke="#d29922" stroke-width="2.5"/>
+    <text x="146" y="209" fill="#8b949e" font-size="14" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">2020</text>
+    <text x="194" y="204" fill="#e6edf3" font-size="16" font-weight="600">Helix operator: $60M penalty</text>
+    <text x="194" y="226" fill="#8b949e" font-size="14">unregistered money services business</text>
+
+    <!-- 2022 -->
+    <circle cx="170" cy="258" r="6" fill="#0d1117" stroke="#d29922" stroke-width="2.5"/>
+    <text x="146" y="263" fill="#8b949e" font-size="14" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">2022</text>
+    <text x="194" y="258" fill="#e6edf3" font-size="16" font-weight="600">OFAC designates Tornado Cash</text>
+    <text x="194" y="280" fill="#8b949e" font-size="14">property blocked; $7B laundered</text>
+
+    <!-- 2023 -->
+    <circle cx="170" cy="312" r="6" fill="#0d1117" stroke="#d29922" stroke-width="2.5"/>
+    <text x="146" y="317" fill="#8b949e" font-size="14" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">2023</text>
+    <text x="194" y="312" fill="#e6edf3" font-size="16" font-weight="600">ChipMixer operator charged</text>
+    <text x="194" y="334" fill="#8b949e" font-size="14">over $3B processed; $46M seized</text>
+
+    <!-- 2024 -->
+    <circle cx="170" cy="366" r="6" fill="#0d1117" stroke="#58a6ff" stroke-width="2.5"/>
+    <text x="146" y="371" fill="#8b949e" font-size="14" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">2024</text>
+    <text x="194" y="366" fill="#e6edf3" font-size="16" font-weight="600">Fifth Circuit: contracts are not property</text>
+    <text x="194" y="388" fill="#8b949e" font-size="14">OFAC overstepped; reversed and remanded</text>
+
+    <!-- 2025 delist -->
+    <circle cx="170" cy="420" r="6" fill="#0d1117" stroke="#58a6ff" stroke-width="2.5"/>
+    <text x="146" y="425" fill="#8b949e" font-size="14" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">2025</text>
+    <text x="194" y="420" fill="#e6edf3" font-size="16" font-weight="600">Treasury delists Tornado Cash</text>
+    <text x="194" y="442" fill="#8b949e" font-size="14">sanctions removed after review</text>
+
+    <!-- 2025 usss -->
+    <circle cx="170" cy="474" r="6" fill="#0d1117" stroke="#d29922" stroke-width="2.5"/>
+    <text x="146" y="479" fill="#8b949e" font-size="14" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">2025</text>
+    <text x="194" y="474" fill="#e6edf3" font-size="16" font-weight="600">Secret Service: operating knowingly is a crime</text>
+    <text x="194" y="496" fill="#8b949e" font-size="14">the duty falls on the operator</text>
+
+    <!-- 2026 -->
+    <circle cx="170" cy="528" r="6" fill="#0d1117" stroke="#3fb950" stroke-width="2.5"/>
+    <text x="146" y="533" fill="#8b949e" font-size="14" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">2026</text>
+    <text x="194" y="528" fill="#e6edf3" font-size="16" font-weight="600">Treasury: lawful users may use mixers</text>
+    <text x="194" y="550" fill="#8b949e" font-size="14">FinCEN withdraws the 2023 mixing proposal</text>
+
+    <!-- legend -->
+    <circle cx="194" cy="590" r="5" fill="#0d1117" stroke="#d29922" stroke-width="2"/>
+    <text x="208" y="594" fill="#8b949e" font-size="13">enforcement</text>
+    <circle cx="310" cy="590" r="5" fill="#0d1117" stroke="#58a6ff" stroke-width="2"/>
+    <text x="324" y="594" fill="#8b949e" font-size="13">court / sanctions</text>
+    <circle cx="458" cy="590" r="5" fill="#0d1117" stroke="#3fb950" stroke-width="2"/>
+    <text x="472" y="594" fill="#8b949e" font-size="13">recognition</text>
+
+    <!-- three positions -->
+    <rect x="716" y="132" width="248" height="392" rx="12" fill="#161b22" stroke="#30363d"/>
+    <text x="740" y="170" fill="#e6edf3" font-size="16" font-weight="600">Three positions</text>
+    <text x="740" y="194" fill="#8b949e" font-size="13">The record separates them.</text>
+
+    <text x="740" y="240" fill="#d29922" font-size="13" font-weight="600">OPERATOR</text>
+    <text x="740" y="262" fill="#c9d1d9" font-size="14">Regulated as a money</text>
+    <text x="740" y="281" fill="#c9d1d9" font-size="14">transmitter, and the party</text>
+    <text x="740" y="300" fill="#c9d1d9" font-size="14">charged in every case here.</text>
+
+    <text x="740" y="344" fill="#58a6ff" font-size="13" font-weight="600">SERVICE</text>
+    <text x="740" y="366" fill="#c9d1d9" font-size="14">The name a sanction can</text>
+    <text x="740" y="385" fill="#c9d1d9" font-size="14">attach to, subject to court</text>
+    <text x="740" y="404" fill="#c9d1d9" font-size="14">review.</text>
+
+    <text x="740" y="448" fill="#3fb950" font-size="13" font-weight="600">CUSTOMER</text>
+    <text x="740" y="470" fill="#c9d1d9" font-size="14">You. The record does not</text>
+    <text x="740" y="489" fill="#c9d1d9" font-size="14">charge the act, so check the</text>
+    <text x="740" y="508" fill="#c9d1d9" font-size="14">service, not the category.</text>
+  </g>
+</svg>

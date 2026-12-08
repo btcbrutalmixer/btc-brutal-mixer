@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="t d">
+<title id="t">CoinJoin compared with a no-pool payout</title>
+<desc id="d">In a CoinJoin, inputs from several participants share one transaction with equal-value outputs. In a no-pool payout, the deposit and the payout are separate transactions, with no shared input and no round to wait for.</desc>
+<rect width="1200" height="520" rx="16" fill="#0d1117"/>
+<text x="48" y="50" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="26" font-weight="600">CoinJoin vs. a no-pool payout</text>
+<text x="48" y="80" fill="#8b949e" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="16">Same word, different transaction structure. Each is a model; the outcome is what you verify.</text>
+
+<g font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif">
+<rect x="40" y="104" width="540" height="336" rx="14" fill="#161b22" stroke="#30363d"/>
+<text x="64" y="140" fill="#f7931a" font-size="21" font-weight="600">CoinJoin</text>
+<text x="64" y="164" fill="#8b949e" font-size="15">one shared transaction, one round</text>
+
+<rect x="64" y="186" width="104" height="32" rx="7" fill="#0d1117" stroke="#30363d"/>
+<text x="80" y="207" fill="#c9d1d9" font-size="14">You</text>
+<rect x="64" y="232" width="104" height="32" rx="7" fill="#0d1117" stroke="#30363d"/>
+<text x="80" y="253" fill="#c9d1d9" font-size="14">Peer A</text>
+<rect x="64" y="278" width="104" height="32" rx="7" fill="#0d1117" stroke="#30363d"/>
+<text x="80" y="299" fill="#c9d1d9" font-size="14">Peer B</text>
+
+<g stroke="#f7931a" stroke-width="2" fill="none">
+<path d="M170 202 H198"/><path d="M170 248 H198"/><path d="M170 294 H198"/>
+</g>
+<g fill="#f7931a">
+<path d="M198 202 l-9 -5 v10 z"/><path d="M198 248 l-9 -5 v10 z"/><path d="M198 294 l-9 -5 v10 z"/>
+</g>
+
+<rect x="200" y="176" width="356" height="160" rx="10" fill="#0d1117" stroke="#f7931a" stroke-opacity="0.6"/>
+<text x="220" y="204" fill="#f0f6fc" font-size="16" font-weight="600">Shared transaction</text>
+<text x="220" y="227" fill="#8b949e" font-size="14">all participants' inputs in one tx</text>
+<rect x="220" y="244" width="88" height="26" rx="6" fill="#161b22" stroke="#30363d"/>
+<text x="234" y="262" fill="#c9d1d9" font-size="13">0.5 BTC</text>
+<rect x="318" y="244" width="88" height="26" rx="6" fill="#161b22" stroke="#30363d"/>
+<text x="332" y="262" fill="#c9d1d9" font-size="13">0.5 BTC</text>
+<rect x="416" y="244" width="88" height="26" rx="6" fill="#161b22" stroke="#30363d"/>
+<text x="430" y="262" fill="#c9d1d9" font-size="13">0.5 BTC</text>
+<text x="220" y="300" fill="#8b949e" font-size="14">equal-value outputs</text>
+<text x="220" y="322" fill="#8b949e" font-size="14">timing and amounts visible in the round</text>
+
+<text x="64" y="382" fill="#c9d1d9" font-size="15">matched peers &#183; wait for a round &#183; outputs of equal value</text>
+<text x="64" y="410" fill="#8b949e" font-size="14">trust sits with the coordinator or wallet</text>
+</g>
+
+<g font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif">
+<rect x="620" y="104" width="540" height="336" rx="14" fill="#161b22" stroke="#30363d"/>
+<text x="644" y="140" fill="#3fb950" font-size="21" font-weight="600">No-pool payout</text>
+<text x="644" y="164" fill="#8b949e" font-size="15">separate transactions, one request</text>
+
+<rect x="644" y="204" width="190" height="96" rx="10" fill="#0d1117" stroke="#30363d"/>
+<text x="660" y="232" fill="#f0f6fc" font-size="16" font-weight="600">Deposit</text>
+<text x="660" y="256" fill="#c9d1d9" font-size="14">you &#8594; service</text>
+<text x="660" y="278" fill="#8b949e" font-size="13">its own transaction</text>
+
+<rect x="930" y="204" width="210" height="96" rx="10" fill="#0d1117" stroke="#30363d"/>
+<text x="946" y="232" fill="#f0f6fc" font-size="16" font-weight="600">Payout</text>
+<text x="946" y="256" fill="#c9d1d9" font-size="14">service stock &#8594; you</text>
+<text x="946" y="278" fill="#8b949e" font-size="13">its own transaction</text>
+
+<path d="M834 252 H930" stroke="#3fb950" stroke-width="2" stroke-dasharray="5 5"/>
+<path d="M930 252 l-10 -5 v10 z" fill="#3fb950"/>
+<text x="845" y="242" fill="#8b949e" font-size="11">same request</text>
+<text x="832" y="286" fill="#3fb950" font-size="11">no shared input</text>
+
+<text x="644" y="382" fill="#c9d1d9" font-size="15">no peers &#183; no round &#183; any amount within the limits</text>
+<text x="644" y="410" fill="#8b949e" font-size="14">trust sits with the service sending the payout</text>
+</g>
+
+<g font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif">
+<path d="M48 468 H1152" stroke="#30363d"/>
+<text x="600" y="498" fill="#8b949e" font-size="16" text-anchor="middle">The shared pool is one method. No on-chain link is the outcome you verify on an explorer.</text>
+</g>
+</svg>

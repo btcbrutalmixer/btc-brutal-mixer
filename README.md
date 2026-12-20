@@ -51,7 +51,7 @@ A signature proves that a key signed something. It does not prove who owns the k
 
 ## The rest of the contract
 
-No account and no KYC: the form asks for an amount and a payout address. The flow is fully automatic, with no operator, no support inbox and no contact channel to wait on. The payout is visible on any block explorer, and the deposit window is stated before you send anything. Page source, registration screen, receipt and payout are four checks you can finish in about a minute. The [privacy and proofs](https://btcbrutalmixer.com/safety) page lists what is and is not stored.
+No account and no KYC: the form asks for an amount and a payout address. The flow is fully automatic: no operator, no support desk, no ticket — the only inbox is a security-report dropbox (`security@btcbrutalmixer.com`), published in `/.well-known/security.txt` and not a support channel. The payout is visible on any block explorer, and the deposit window is stated before you send anything. Page source, registration screen, receipt and payout are four checks you can finish in about a minute. The [privacy and proofs](https://btcbrutalmixer.com/safety) page lists what is and is not stored.
 
 This is not a list of virtues. It is a list of things you can confirm or reject without asking anyone.
 
